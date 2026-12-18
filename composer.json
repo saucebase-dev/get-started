@@ -1,0 +1,55 @@
+{
+  "name": "saucebase/get-started",
+  "description": "A setup guide for a new Saucebase app: a launcher on every page that opens a list of first steps (your logo, your first module, an admin account, Stripe keys, an AI provider key), each ticked from the app's real state. Shown on the developer's machine only, and removed with one command. Vue and React (Inertia).",
+  "keywords": [
+    "saucebase",
+    "saucebase-module",
+    "laravel",
+    "laravel-package",
+    "inertiajs",
+    "vuejs",
+    "reactjs",
+    "onboarding",
+    "getting-started",
+    "setup-guide",
+    "checklist"
+  ],
+  "homepage": "https://docs.saucebase.dev/modules/get-started/",
+  "type": "saucebase-module",
+  "license": "MIT",
+  "version": "1.0.0",
+  "require": {
+    "saucebase/core": "^3.6"
+  },
+  "authors": [
+    {
+      "name": "Saucebase",
+      "email": "hello@saucebase.dev"
+    }
+  ],
+  "extra": {
+    "saucebase": {
+      "frameworks": [
+        "vue",
+        "react"
+      ]
+    },
+    "laravel": {
+      "providers": [
+        "Modules\\GetStarted\\Providers\\GetStartedServiceProvider"
+      ]
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Modules\\GetStarted\\": "src/",
+      "Modules\\GetStarted\\Tests\\Support\\": "tests/Support/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Modules\\GetStarted\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable"
+}

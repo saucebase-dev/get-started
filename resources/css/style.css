@@ -1,0 +1,27 @@
+/*
+ * On a wide screen the guide is a panel beside the page, not over it: the page gives up
+ * the sheet's width (24rem, its `sm:max-w-sm`). Narrower, the sheet covers the page.
+ *
+ * Every rule here applies only while the guide's sheet is on the page (open, or closing):
+ * this file ships with the app's CSS in every environment.
+ */
+@media (min-width: 1024px) {
+    body:has([data-get-started-sheet]) {
+        transition: padding-right 300ms ease-in-out;
+    }
+
+    /* What is pinned to the window does not follow the page's padding: the site's header,
+       and core's right-hand corners, which read `--corner-inset-right`. */
+    body:has([data-get-started-sheet]) header.fixed {
+        transition-property: all;
+    }
+
+    body:has([data-get-started-sheet][data-state='open']) {
+        padding-right: 24rem;
+        --corner-inset-right: 24rem;
+    }
+
+    body:has([data-get-started-sheet][data-state='open']) header.fixed {
+        right: 24rem;
+    }
+}
