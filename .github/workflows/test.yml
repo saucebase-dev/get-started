@@ -15,5 +15,8 @@ jobs:
         uses: saucebase-dev/core/.github/workflows/test-module.yml@main
         with:
             module: get-started
+            # Until core releases the corner slots and saucebase:module-remove: then drop this
+            # line and raise saucebase/core in composer.json to that release.
+            core_ref: renanroble-get-started-poc
             # The modules whose steps the tests cover: without them those tests skip.
             dependencies: saucebase/auth saucebase/billing saucebase/ai-chat
