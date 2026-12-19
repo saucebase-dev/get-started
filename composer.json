@@ -17,7 +17,7 @@
   "homepage": "https://docs.saucebase.dev/modules/get-started/",
   "type": "saucebase-module",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "v0.1.0",
   "require": {
     "saucebase/core": "^3.7"
   },
